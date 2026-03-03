@@ -1,0 +1,10 @@
+C:\Users\PC\Documents\C#\bai4\bai4\bin\Debug\bai4.exe.config
+C:\Users\PC\Documents\C#\bai4\bai4\bin\Debug\bai4.exe
+C:\Users\PC\Documents\C#\bai4\bai4\bin\Debug\bai4.pdb
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.Form1.resources
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.Properties.Resources.resources
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.csproj.GenerateResource.cache
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.exe
+C:\Users\PC\Documents\C#\bai4\bai4\obj\Debug\bai4.pdb

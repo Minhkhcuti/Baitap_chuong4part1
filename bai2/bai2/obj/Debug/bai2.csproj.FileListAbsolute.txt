@@ -1,0 +1,10 @@
+C:\Users\PC\Documents\C#\bai2\bai2\bin\Debug\bai2.exe.config
+C:\Users\PC\Documents\C#\bai2\bai2\bin\Debug\bai2.exe
+C:\Users\PC\Documents\C#\bai2\bai2\bin\Debug\bai2.pdb
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.Form1.resources
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.Properties.Resources.resources
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.csproj.GenerateResource.cache
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.exe
+C:\Users\PC\Documents\C#\bai2\bai2\obj\Debug\bai2.pdb
